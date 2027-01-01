@@ -1,2 +1,22 @@
 # Agile-Mini-Project
-Mini-Project for Agile Software Development 
+
+## Team Members 
+1.Rupali Shewale
+2.Harshada Patil
+3.Monika Shewale
+
+## Project Description
+This project is developed as part of Agile Software Development Practical
+
+This project aims to develop a user-friendly application using Agile methodology
+
+## Tools & Technologies
+-HTML
+-CSS
+-JavaScript
+-GitHub 
+-VS Code
+
+## Branching Strategy
+.main:Stable project code
+.feature/*:Individual feature development
